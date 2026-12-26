@@ -1,0 +1,38 @@
+name: codelens
+description: "CodeLens - GitHub Explorer & Developer Portfolio"
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  dio: ^5.11.1
+  firebase_core: ^3.15.0
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.0
+  firebase_analytics: ^11.6.0
+  google_sign_in: ^7.2.0
+  fl_chart: 1.0.0
+  share_plus: ^12.0.2
+  flutter_widget_from_html: ^0.17.4
+  shared_preferences: ^2.5.3
+  flutter_native_splash: ^2.4.7
+  smooth_page_indicator: 1.2.1
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+
+flutter_native_splash:
+  color: "#0D1117"
+  image: assets/logo.png
+  android_12:
+    color: "#0D1117"
+    image: assets/logo_android12.png

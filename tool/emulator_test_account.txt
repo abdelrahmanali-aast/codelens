@@ -1,0 +1,4 @@
+# Test account for the LOCAL Firebase emulator only (not a real account).
+name: Test Student
+email: student@example.test
+password: emulator-pass-1
