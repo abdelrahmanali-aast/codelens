@@ -70,6 +70,8 @@ Copy-Item lib/firebase_options.example.dart lib/firebase_options.dart
    flutterfire configure --platforms=android --android-package-name=com.abdelrahman.codelens
    ```
    If `flutterfire` is not found, add `%LOCALAPPDATA%\Pub\Cache\bin` to PATH.
+
+   Also add a **Web app** in Project settings → Your apps. Without it the verification email link can have an empty `apiKey` and fail with "The selected page mode is invalid".
 4. **Authentication → Sign-in method**: enable **Email/Password**, **Google** (choose a support email) and **GitHub**.
 5. **GitHub OAuth app** (for GitHub sign-in): GitHub → Settings → Developer settings → [OAuth Apps](https://github.com/settings/developers) → *New OAuth App*.
    - Homepage URL: `https://<project-id>.firebaseapp.com`
